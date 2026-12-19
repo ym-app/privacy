@@ -1,0 +1,5 @@
+{
+  "shabbatLock": true,
+  "winter": { "lock": "15:50", "unlock": "18:30" },
+  "summer": { "lock": "17:10", "unlock": "20:35" }
+}
